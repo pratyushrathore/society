@@ -1,0 +1,139 @@
+0:65:color - Green - 94 - 24 --- number - One - 6 - 30 --- 
+1:79:color - Green - 54 - 39 --- number - Three - 46 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Green - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 62 - 63 --- number - Two - 38 - 49 --- 
+
+0:65:color - Green - 92 - 24 --- number - Two - 8 - 30 --- 
+1:79:color - Blue - 54 - 39 --- number - Two - 46 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 62 - 63 --- number - Three - 38 - 49 --- 
+
+0:65:color - Green - 88 - 24 --- number - Three - 12 - 30 --- 
+1:79:color - Blue - 54 - 39 --- number - Three - 46 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 60 - 63 --- number - Three - 40 - 49 --- 
+
+0:65:color - Green - 84 - 24 --- number - Three - 16 - 30 --- 
+1:79:color - Blue - 52 - 39 --- number - Three - 48 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Green - 81 - 24 --- number - Three - 19 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Green - 78 - 24 --- number - Three - 22 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Green - 76 - 24 --- number - Three - 24 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Green - 74 - 24 --- number - Three - 26 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Green - 72 - 24 --- number - Three - 28 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Green - 70 - 24 --- number - Three - 30 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Green - 68 - 24 --- number - Three - 32 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Green - 66 - 24 --- number - Three - 34 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Green - 64 - 24 --- number - Three - 36 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Green - 62 - 24 --- number - Three - 38 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Blue - 60 - 24 --- number - Three - 40 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Blue - 58 - 24 --- number - Three - 42 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Blue - 57 - 24 --- number - Three - 43 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Blue - 56 - 24 --- number - Three - 44 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Blue - 55 - 24 --- number - Three - 45 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Blue - 54 - 24 --- number - Three - 46 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Blue - 53 - 24 --- number - Three - 47 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Blue - 52 - 24 --- number - Three - 48 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+0:65:color - Blue - 51 - 24 --- number - Three - 49 - 30 --- 
+1:79:color - Blue - 50 - 39 --- number - Three - 50 - 0 --- 
+2:11:color - Blue - 34 - 35 --- number - Three - 66 - 2 --- 
+3:0:color - Blue - 46 - 44 --- number - Three - 54 - 41 --- 
+4:56:color - Blue - 59 - 63 --- number - Three - 41 - 49 --- 
+
+Equilibrium reached

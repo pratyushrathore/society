@@ -1,0 +1,14 @@
+[
+	{
+		"id": "color",
+		"name": "Color",
+		"num_values": 3,
+		"values": ["Red", "Green", "Blue"]
+	},
+	{
+		"id": "number",
+		"name": "Number",
+		"num_values": 4,
+		"values": ["One", "Two", "Three", "Four"]
+	}
+]
